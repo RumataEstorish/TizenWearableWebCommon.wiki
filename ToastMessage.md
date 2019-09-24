@@ -11,7 +11,7 @@ Tiny wrapper around system toast
 </head>
 ```
 
-#### Create intanse
+#### Create instance
 ```
 var toastMessage = new ToastMessage('popupToast', 'popupToastContent');
 ```
