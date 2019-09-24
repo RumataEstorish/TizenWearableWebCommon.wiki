@@ -1,5 +1,15 @@
 Different methods, which can be helpful
 
+### Install
+1. copy utils-x.x.x.x.js into your project
+1. add link to main html file:
+```
+<head>
+  <script type="text/javascript" src="js/utils-x.x.x.x.js"></script>
+</head>
+```
+
+### Use
 #### Date time methods:
 Date extensions:
 ```
