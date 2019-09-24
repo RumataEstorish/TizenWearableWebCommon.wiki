@@ -1,4 +1,4 @@
-Input solution
+Draws input window and handles input from all watch generation. For Gear 2.0 it requires TypeGear app, for Gear S it draws rectangular window, for cirle devices other shape :)
 
 ![](https://github.com/RumataEstorish/TizenWearableWebCommon/blob/master/screenshots/input.png)
 
