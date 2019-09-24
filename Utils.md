@@ -99,7 +99,7 @@ Utils.generateUUID
 Append html to div where cursor is
 ```
 Utils.appendHtmlAtCaret(html, selectPastedContent)
-``
+```
 html - html should be appended
 selectPastedContent - if set to true, new content will be selected
 
