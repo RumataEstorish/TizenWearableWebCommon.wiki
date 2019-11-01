@@ -12,3 +12,17 @@ Wrapper around samsung accessory protocol. Android part codes I will add later. 
 <script type="text/javascript" src="js/sap-x.x.x.x.js"></script>
 
 ```
+
+#### Initialize
+
+``` 
+var sap = new SAP('providerName', receiveCallback);
+```
+providerName - name of agent. Currently not used<br>
+receiveCallback - function(channelId, data). Channelid - channel number, data - custom data format<br>
+<br>
+then connect
+```
+sap.connect();
+```
+Returns promise. Can return following errors:
