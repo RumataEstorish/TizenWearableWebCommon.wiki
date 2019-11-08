@@ -94,7 +94,7 @@ sap.sendData(98, JSON.stringify('{yourData:value}')).then(function(){
 Note! If watch are not connected, then SAP will connect itself.<br>
 
 #### Channels
-You should describe channels like official guide recommends (f.e. [here](https://developer.samsung.com/galaxy-watch/develop/creating-your-first-app/web-companion/use-sap)<br>
+You should describe channels like official guide recommends (f.e. [here](https://developer.samsung.com/galaxy-watch/develop/creating-your-first-app/web-companion/use-sap))<br>
 But I have some reserved channels:
 ```
 <serviceChannel id="97" dataRate="low" priority="high" reliability= "enable"/>
