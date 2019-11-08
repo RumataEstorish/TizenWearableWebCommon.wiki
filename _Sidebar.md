@@ -4,3 +4,4 @@ Components
 * #### [Log](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/Log)
 * #### [Utils](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/Utils)
 * #### [Input](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/Input)
+* #### [SAP](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/SAP)
