@@ -55,4 +55,10 @@ if (Input.isInputPage === true){
 }
 ```
 
+##### Priveleges
+You should add this:
+```
+<tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+```
+
 ##### Other methods usage on your own risk!
