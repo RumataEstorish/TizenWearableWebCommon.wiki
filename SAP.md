@@ -21,7 +21,7 @@ Wrapper around samsung accessory protocol. Android part codes I will add later. 
 var sap = new SAP('providerName', receiveCallback);
 ```
 providerName - name of agent. Currently not used<br>
-receiveCallback - function(channelId, data). Channelid - channel number, data sent from phone<br>
+receiveCallback - function(channelId, data). ChannelId - channel number, data sent from phone<br>
 <br>
 #### Connect to watch
 ```
