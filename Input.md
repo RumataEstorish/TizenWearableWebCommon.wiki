@@ -3,7 +3,7 @@ Draws input window and handles input from all watch generation. For Gear 2.0 it 
 ![](https://github.com/RumataEstorish/TizenWearableWebCommon/blob/master/screenshots/input.png)
 
 ### Install
-* copy `input-x.x.x.x.js`, `inputStyleCircle.css`, `inputStyleSquare.css`, `tick.png`, `typeGear-x.x.x.js`, `utils-x.x.x.x.js` into your project `/js/input` folder. It's important!
+* copy `input-x.x.x.x.js`, `inputStyleCircle.css`, `inputStyleSquare.css`, `tick.png`, `typeGear-x.x.x.js` into your project `/js/input` folder. It's important! And `utils-x.x.x.x.js` anywhere.
 * add links to your main html
 ```
 <script type="text/javascript" src="js/input/typeGear-x.x.x.js"></script>
