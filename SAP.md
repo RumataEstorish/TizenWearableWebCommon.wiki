@@ -132,6 +132,7 @@ sap.getLocation(forceAcuireFromPhone).then(function(position){
 },
 function(err){
   // Handle error here
+  // When location request goes through phone, you can get SAP.GET_LOCATION_CANCELLED error
 });
 ```
 Position is following:
