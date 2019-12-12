@@ -167,3 +167,27 @@ You should add this:
 
 #### File transfer
 // TODO describe file transfer
+
+#### Internet handle with GearHttp
+In order to support older watch models, you shouldn't use XMLHttpRequest directly. Use instead:
+```
+var r = new GearHttp(sap, forceSendTrafficThroughAndroid);
+```
+where:
+1. sap - instance of SAP
+2. forceSendTrafficThroughAndroid - true when you should always pass traffic through android phone SAP codes
+then you can use in like normal XMLHttpRequest:
+```
+r.open('POST', 'https://google.com');
+r.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+r.onreadystatechange = function(){
+
+// handle here
+// if no internet available you'll receive following:
+  if (r.request.status === 0 && r.request.readyState === 4 && r.request.responseText === ''){
+    alert('No internet');
+  }
+}
+
+r.send('data=mydata');
+```
