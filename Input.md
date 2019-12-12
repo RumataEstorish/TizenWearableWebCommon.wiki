@@ -9,8 +9,6 @@ Draws input window and handles input from all watch generation. For Gear 2.0 it 
 <script type="text/javascript" src="js/input/typeGear-x.x.x.js"></script>
 <script type="text/javascript" src="js/input/input-x.x.x.x.js"></script>
 <script type="text/javascript" src="js/utils-x.x.x.x.js"></script>
-<link rel="stylesheet" type="text/css" href="js/input/inputStyleCircle.css">
-<link rel="stylesheet" type="text/css" href="js/input/inputStyleSquare.css">
 ```
 ### Use
 1. Get gear model like this:
