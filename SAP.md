@@ -176,6 +176,7 @@ var r = new GearHttp(sap, forceSendTrafficThroughAndroid);
 where:
 1. sap - instance of SAP
 2. forceSendTrafficThroughAndroid - true when you should always pass traffic through android phone SAP codes<br>
+
 then you can use in like normal XMLHttpRequest:
 ```
 r.open('POST', 'https://google.com');
