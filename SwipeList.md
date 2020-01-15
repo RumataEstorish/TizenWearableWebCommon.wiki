@@ -1,3 +1,8 @@
+Tiny wrapper around system swipe list
+
+![SwipeList left](/screenshots/swipeListLeft.png)
+![SwipeList right](/screenshots/swipeListRight.png)
+
 ### Install
 1. Copy `swipeList-x.x.x.x.js` into your project
 2. add link to main html file:
