@@ -45,6 +45,7 @@
 in url parameter specify your own images
 
 4. create images
+<br>
 I'm using 64x90 blank space with white image 33x33 inside. In other words 33x33 image and add transparent space around until total image 64x90
 
 ### Usage
