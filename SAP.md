@@ -133,13 +133,13 @@ sap.getLocation(forceAcuireFromPhone).then(function(position){
 function(err){
   // Handle error here
   switch(err.code){
-    case err.POSITION_UNAVAILABLE:
+    case SAP.LOCATION_ERROR_CODES.POSITION_UNAVAILABLE:
        // suggest user turn GPS on
        break;
-    case err.PERMISSION_DENIED:
+    case SAP.LOCATION_ERROR_CODES.PERMISSION_DENIED:
        // suggest user grant permission
        break;
-    case err.TIMEOUT:
+    case SAP.LOCATION_ERROR_CODES.TIMEOUT:
        // suggest user get out of building and try again
        break;
     default:
