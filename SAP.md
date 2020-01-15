@@ -132,7 +132,21 @@ sap.getLocation(forceAcuireFromPhone).then(function(position){
 },
 function(err){
   // Handle error here
-  // When location request goes through phone, you can get SAP.GET_LOCATION_CANCELLED error
+  switch(err.code){
+    case err.POSITION_UNAVAILABLE:
+       // suggest user turn GPS on
+       break;
+    case err.PERMISSION_DENIED:
+       // suggest user grant permission
+       break;
+    case err.TIMEOUT:
+       // suggest user get out of building and try again
+       break;
+    default:
+       // nothing can be done here, I suppose
+       alert(err.message);
+       break;
+  }
 });
 ```
 Position is following:
@@ -149,6 +163,7 @@ Position is following:
 }
 ```
 Don't forget to add privilege as described below and channel as described above.
+<br>
 
 #### Priveleges
 You should add this:
