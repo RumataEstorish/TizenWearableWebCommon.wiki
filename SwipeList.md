@@ -1,7 +1,7 @@
 Tiny wrapper around system swipe list
 
-![SwipeList left](/screenshots/swipeListLeft.png)
-![SwipeList right](/screenshots/swipeListRight.png)
+![SwipeList left](https://github.com/RumataEstorish/TizenWearableWebCommon/blob/master/screenshots/swipeListLeft.png)
+![SwipeList right](https://github.com/RumataEstorish/TizenWearableWebCommon/blob/master/screenshots/swipeListRight.png)
 
 ### Install
 1. Copy `swipeList-x.x.x.x.js` into your project
