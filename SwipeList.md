@@ -27,13 +27,26 @@
 ```
 3. set styles in your `style.css`
 ```
-// TODO style here
+.ui-swipelist-left .ui-swipelist-icon {
+  -webkit-mask-image: url('../images/checkmark.png');
+  -moz-mask-image:  url('../images/checkmark.png');
+  -ms-mask-image:  url('../images/checkmark.png');
+  -o-mask-image:  url('../images/checkmark.png');
+}
+
+.ui-swipelist-right .ui-swipelist-icon {
+  -webkit-mask-image: url('../images/schedule.png');
+  -moz-mask-image:  url('../images/schedule.png');
+  -ms-mask-image:  url('../images/schedule.png');
+  -o-mask-image:  url('../images/schedule.png');
+}
+
 ```
+in url parameter specify your own images
 
 4. create images
-```
-// TODO images sizes and colors here
-```
+I'm using 64x90 blank space with white image 33x33 inside. In other words 33x33 image and add transparent space around until total image 64x90
+
 ### Usage
 ```
 new SwipeList(pageNameWithList, function(evt){ 
