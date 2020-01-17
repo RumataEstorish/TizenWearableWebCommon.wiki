@@ -111,10 +111,6 @@ SAP.NETWORK_CHANNEL_ID
 SAP.LOCATION_CHANNEL_ID
 ```
 #### Special methods
-Send command to phone to open app. You should handle it in your Android app.
-```
-sap.openPhoneApp();
-```
 
 Send open link on phone. You should handle it in your Android app.
 ```
