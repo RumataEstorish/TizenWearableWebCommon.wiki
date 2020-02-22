@@ -187,3 +187,8 @@ Get hash code
 ```
 Utils.hashCode(string)
 ```
+
+Compare path regarding / or \. Returns true of false
+```
+Utils.comparePath(path1, path2)
+```
