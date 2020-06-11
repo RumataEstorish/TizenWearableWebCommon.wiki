@@ -182,11 +182,18 @@ You should add this:
 #### Internet handle with GearHttp
 In order to support older watch models, you shouldn't use XMLHttpRequest directly. Use instead:
 ```
-var r = new GearHttp(sap, forceSendTrafficThroughAndroid);
+var r = new GearHttp(sap, watchModel, forceSendTrafficThroughAndroid);
 ```
 where:
 1. sap - instance of SAP
-2. forceSendTrafficThroughAndroid - true when you should always pass traffic through android phone SAP codes<br>
+2. watchModel - model of watch received from Tizen
+<br>
+```
+ tizen.systeminfo.getPropertyValue("BUILD", function(res) {
+		res.model;
+ });
+```
+3. forceSendTrafficThroughAndroid - true when you should always pass traffic through android phone SAP codes<br>
 
 then you can use in like normal XMLHttpRequest:
 ```
@@ -202,4 +209,13 @@ r.onreadystatechange = function(){
 }
 
 r.send('data=mydata');
+```
+#### Migration v1.2 -> v1.3
+Instead of 
+```
+new GearHttp(sap, forcePhone);
+```
+use
+```
+new GearHttp(sap, watchModel, forcePhone);
 ```
