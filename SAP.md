@@ -187,7 +187,6 @@ var r = new GearHttp(sap, watchModel, forceSendTrafficThroughAndroid);
 where:
 1. sap - instance of SAP
 2. watchModel - model of watch received from Tizen
-<br>
 ```
  tizen.systeminfo.getPropertyValue("BUILD", function(res) {
 		res.model;
