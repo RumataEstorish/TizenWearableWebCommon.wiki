@@ -210,7 +210,7 @@ r.onreadystatechange = function(){
 
 r.send('data=mydata');
 ```
-#### Migration v1.2 -> v1.3
+#### Migration GearHttp v1.2 -> v1.3
 Instead of 
 ```
 new GearHttp(sap, forcePhone);
