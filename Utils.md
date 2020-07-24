@@ -13,6 +13,21 @@ Different methods, which can be helpful
 #### Date time methods:
 Date extensions:
 ```
+parseWithTimeZone(dateString)
+```
+Returns date in current timezone without convertion
+
+```
+toDisplayDateYear
+```
+Returns date in format dd.mm.yyyy and month with leading zero
+
+```
+toDisplayDateTimeYear
+```
+Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero
+
+```
 toDateInputValue
 ```
 Date for filling date input box
@@ -48,6 +63,21 @@ toYYYYMMDDTHHMMSS
 Returns date in YYYY-MM-DDThh:mm:ss format
 
 TZDate extensions:
+```
+parseWithTimeZone(dateString)
+```
+Returns date in current timezone without convertion
+
+```
+toDisplayDateYear
+```
+Returns date in format dd.mm.yyyy and month with leading zero
+
+```
+toDisplayDateTimeYear
+```
+Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero
+
 ```
 toDisplayTime
 ```
