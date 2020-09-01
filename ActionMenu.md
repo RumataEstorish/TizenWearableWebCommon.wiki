@@ -30,6 +30,7 @@ Get menu items:
 Change items visibility:
 - `actionMenu.showMenuItem('itemName');`
 - `actionMenu.hideMenuItem('menuName');`
+- `actionMenu.setMenuItemVisibility('menuName', true/false);`
 
 #### Work with menu
 - Check menu is opened:<br>
