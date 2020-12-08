@@ -13,6 +13,16 @@ Different methods, which can be helpful
 #### Date time methods:
 Date extensions:
 ```
+isHour12()
+```
+Return true if 12 hour format, false if 24
+
+```
+getHoursConsiderAp()
+```
+Return 12 when AM/PM format and 24 when not AM/PM format
+
+```
 parseWithTimeZone(dateString)
 ```
 Returns date in current timezone without convertion
@@ -25,7 +35,7 @@ Returns date in format dd.mm.yyyy and month with leading zero
 ```
 toDisplayDateTimeYear
 ```
-Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero
+Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero (AM/PM if set in system)
 
 ```
 toDateInputValue
@@ -35,12 +45,12 @@ Date for filling date input box
 ```
 toDisplayDateTime
 ```
-Date and time for display without year. Returns dd.mm hh:MM with leading zero
+Date and time for display without year. Returns dd.mm hh:MM with leading zero  (AM/PM if set in system)
 
 ```
 toDisplayTime
 ```
-Time for display without seconds. Returns hh:mm with leading zero
+Time for display without seconds. Returns hh:mm with leading zero  (AM/PM if set in system)
 
 ```
 toDisplayDate
@@ -64,6 +74,16 @@ Returns date in YYYY-MM-DDThh:mm:ss format
 
 TZDate extensions:
 ```
+isHour12()
+```
+Return true if 12 hour format, false if 24
+
+```
+getHoursConsiderAp()
+```
+Return 12 when AM/PM format and 24 when not AM/PM format
+
+```
 parseWithTimeZone(dateString)
 ```
 Returns date in current timezone without convertion
@@ -76,12 +96,12 @@ Returns date in format dd.mm.yyyy and month with leading zero
 ```
 toDisplayDateTimeYear
 ```
-Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero
+Returns date in format dd.mm.yyyy hh:MM, mm and MM with leading zero  (AM/PM if set in system)
 
 ```
 toDisplayTime
 ```
-Returns date in hh:mm with leading zero
+Returns date in hh:mm with leading zero  (AM/PM if set in system)
 
 ```
 toDisplayDate
