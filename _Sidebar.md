@@ -1,5 +1,6 @@
 Components
 * #### [ActionMenu](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/ActionMenu)
+* #### [ContextMenu](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/ContextMenu)
 * #### [ToastMessage](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/ToastMessage)
 * #### [SwipeList](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/SwipeList)
 * #### [Log](https://github.com/RumataEstorish/TizenWearableWebCommon/wiki/Log)
