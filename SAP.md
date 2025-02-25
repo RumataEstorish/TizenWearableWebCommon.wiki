@@ -1,4 +1,4 @@
-Wrapper around samsung accessory protocol. Android part codes I will add later. Utilizes connection, reconnection, sending data etc
+Wrapper around samsung accessory protocol. Android part codes can be seen in [GearHub](https://github.com/RumataEstorish/GearHub) [SAP module](https://github.com/RumataEstorish/GearHub/tree/main/sap). Utilizes connection, reconnection, sending data etc
 
 #### Install
 1. copy sap-x.x.x.x.js into your project
